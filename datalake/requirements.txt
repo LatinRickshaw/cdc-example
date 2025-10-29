@@ -1,0 +1,5 @@
+kafka-python==2.0.2
+pyarrow==14.0.1
+numpy<2
+pandas
+python-dateutil
